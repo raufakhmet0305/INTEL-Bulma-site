@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Регистрация — INTEL</title>
+  <link rel="stylesheet" href="./css/bulma.min.css" />
+</head>
+<body>
+       <nav class="navbar" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="index.html"><strong>INTEL</strong></a>
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBasicExample">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
+
+  <div id="navbarBasicExample" class="navbar-menu">
+
+    <div class="navbar-end">
+          <a class="navbar-item">
+        <a href="index.html" class="navbar-item">Home</a>
+      </a>
+
+      <a class="navbar-item">
+        <a href="news.html" class="navbar-item">News</a>
+      </a>
+
+      <div class="navbar-item has-dropdown is-hoverable">
+        <a class="navbar-link">
+          More
+        </a>
+
+        <div class="navbar-dropdown">
+          <a class="navbar-item"> 
+           <a href="about.html" class="navbar-item">About</a>
+          </a>
+          <a class="navbar-item">
+           <a href="contact.html" class="navbar-item">Contact</a>
+          </a>
+          <hr class="navbar-divider">
+        </div>
+      </div>
+      <div class="navbar-item">
+        <div class="buttons">
+          <a class="button is-primary" href="signup.html">
+            <strong>Sign up</strong>
+          </a>
+          <a class="button is-dark" href="./price.html">
+            Price
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+  <section class="hero is-light">
+    <div class="hero-body">
+      <div class="container">
+        <h1 class="title has-text-centered">Создать аккаунт ASTEL</h1>
+        <h2 class="subtitle has-text-centered">Быстрая регистрация — подключитесь к нашим сервисам за несколько минут</h2>
+      </div>
+    </div>
+  </section>
+
+
+  <main class="section">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8-tablet is-7-desktop is-6-widescreen">
+
+          <div class="box">
+            <h3 class="title is-4">Регистрация</h3>
+            <p class="mb-4">Заполните форму для создания учётной записи. Все поля, помеченные *, обязательны.</p>
+
+            <form id="signupForm" novalidate aria-describedby="form-help">
+        
+              <div class="field">
+                <label class="label" for="fullname">ФИО <span aria-hidden="true">*</span></label>
+                <div class="control has-icons-left">
+                  <input id="fullname" class="input" type="text" name="fullname" placeholder="Иван Иванов" required aria-required="true" />
+                  <span class="icon is-small is-left" aria-hidden="true">👤</span>
+                </div>
+                <p id="fullnameError" class="help is-danger" role="alert" aria-live="polite" hidden></p>
+              </div>
+
+       
+              <div class="field">
+                <label class="label" for="email">Email <span aria-hidden="true">*</span></label>
+                <div class="control has-icons-left">
+                  <input id="email" class="input" type="email" name="email" placeholder="email@example.com" required aria-required="true" />
+                  <span class="icon is-small is-left" aria-hidden="true">@</span>
+                </div>
+                <p id="emailError" class="help is-danger" role="alert" aria-live="polite" hidden></p>
+              </div>
+
+        
+              <div class="field">
+                <label class="label" for="phone">Телефон</label>
+                <div class="control has-icons-left">
+                  <input id="phone" class="input" type="tel" name="phone" placeholder="+7 (7__) ___-__-__" inputmode="tel" />
+                  <span class="icon is-small is-left" aria-hidden="true">📞</span>
+                </div>
+                <p id="phoneHelp" class="help">Формат: +7 (XXX) XXX-XX-XX — не обязателен, но поможет нам быстрее связаться.</p>
+                <p id="phoneError" class="help is-danger" role="alert" aria-live="polite" hidden></p>
+              </div>
+
+    
+              <div class="field">
+                <label class="label" for="password">Пароль <span aria-hidden="true">*</span></label>
+                <div class="control has-icons-left has-icons-right">
+                  <input id="password" class="input" type="password" name="password" required aria-required="true" aria-describedby="pwdHelp pwdStrength" autocomplete="new-password" />
+                  <span class="icon is-small is-left" aria-hidden="true">🔒</span>
+                  <button type="button" class="button is-small is-white" id="togglePwd" aria-label="Показать/скрыть пароль" style="position:absolute;right:0.5rem;top:0.5rem;">
+                    Показать
+                  </button>
+                </div>
+                <p id="pwdHelp" class="help">Минимум 8 символов, смесь букв, цифр и символов повышает защиту.</p>
+                <progress id="pwdStrength" class="progress" value="0" max="4" aria-hidden="false" style="height:0.9rem;"></progress>
+                <p id="passwordError" class="help is-danger" role="alert" aria-live="polite" hidden></p>
+              </div>
+
+              <div class="field">
+                <label class="label" for="confirmPassword">Подтвердите пароль <span aria-hidden="true">*</span></label>
+                <div class="control has-icons-left">
+                  <input id="confirmPassword" class="input" type="password" name="confirmPassword" required aria-required="true" autocomplete="new-password" />
+                  <span class="icon is-small is-left" aria-hidden="true">🔒</span>
+                </div>
+                <p id="confirmError" class="help is-danger" role="alert" aria-live="polite" hidden></p>
+              </div>
+
+           
+              <div class="field">
+                <label class="label" for="plan">Тарифный план</label>
+                <div class="control">
+                  <div class="select is-fullwidth">
+                    <select id="plan" name="plan" aria-label="Выбор тарифного плана">
+                      <option value="home">Домашний — Комфорт</option>
+                      <option value="fast">Домашний — Быстрый</option>
+                      <option value="business">Бизнес — PRO</option>
+                    </select>
+                  </div>
+                </div>
+                <p class="help">Можно изменить позже в личном кабинете.</p>
+              </div>
+
+  
+              <div class="field">
+                <label class="label" for="promo">Промокод</label>
+                <div class="control">
+                  <input id="promo" class="input" type="text" name="promo" placeholder="Если есть" />
+                </div>
+                <p id="promoHelp" class="help">Введите промокод (при наличии) до отправки формы.</p>
+              </div>
+
+        
+              <div class="field">
+                <div class="control">
+                  <label class="checkbox">
+                    <input id="terms" type="checkbox" name="terms" required aria-required="true" />
+                    Я принимаю <a href="#" target="_blank" rel="noopener">условия использования</a> и <a href="#" target="_blank" rel="noopener">политику конфиденциальности</a>.
+                  </label>
+                </div>
+                <p id="termsError" class="help is-danger" role="alert" aria-live="polite" hidden></p>
+              </div>
+
+         
+              <div style="display:none;">
+                <label>Если вы человек — оставьте это поле пустым<input type="text" name="hp" tabindex="-1" autocomplete="off" /></label>
+              </div>
+
+       
+              <div class="field is-grouped is-justify-content-space-between">
+                <div class="control">
+                  <button id="submitBtn" class="button is-primary" type="submit" disabled>Создать аккаунт</button>
+                </div>
+                <div class="control">
+                  <a class="button is-light" href="index.html">У меня уже есть аккаунт</a>
+                </div>
+              </div>
+
+              <p id="form-help" class="help">Мы никогда не передаём ваши данные третьим лицам без согласия.</p>
+            </form>
+          </div>
+
+    
+          <aside class="box">
+            <h4 class="title is-6">Преимущества регистрации</h4>
+            <ul>
+              <li>Моментальное подключение услуг</li>
+              <li>Доступ к личному кабинету</li>
+              <li>Спецпредложения и акции</li>
+            </ul>
+          </aside>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+
+  <div id="successModal" class="modal" aria-hidden="true">
+    <div class="modal-background"></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="successTitle" style="max-width:640px;">
+      <header class="modal-card-head">
+        <p id="successTitle" class="modal-card-title">Успешная регистрация</p>
+        <button class="delete" aria-label="close"></button>
+      </header>
+      <section class="modal-card-body">
+        <p>Поздравляем! Ваша учётная запись создана. Мы отправили подтверждение на указанный email (на данном макете — имитация).</p>
+        <p class="mt-3">Далее вы можете перейти в личный кабинет или завершить подключение услуг.</p>
+      </section>
+      <footer class="modal-card-foot">
+        <a href="index.html" class="button is-link">Перейти в кабинет</a>
+        <button class="button" id="closeSuccess">Закрыть</button>
+      </footer>
+    </div>
+  </div>
+
+
+  <footer class="footer">
+    <div class="content has-text-centered">
+      <p>© INTEL, 2025 — безопасность ваших данных для нас важна.</p>
+    </div>
+  </footer>
+
+
+  <style>
+ 
+    .help.is-danger[hidden] { display:none; }
+    .input[aria-invalid="true"] { border-color: #ff3860; box-shadow: none; }
+    .progress { margin-top:0.5rem; }
+ 
+    .control { position: relative; }
+    #togglePwd { right: 0.5rem; top: 0.35rem; }
+  </style>
+
+
+  <script>
+    (function () {
+    
+      const $ = sel => document.querySelector(sel);
+      const $$ = sel => Array.from(document.querySelectorAll(sel));
+
+    
+      const form = $('#signupForm');
+      const submitBtn = $('#submitBtn');
+      const fullname = $('#fullname');
+      const email = $('#email');
+      const phone = $('#phone');
+      const password = $('#password');
+      const confirmPassword = $('#confirmPassword');
+      const terms = $('#terms');
+      const pwdStrength = $('#pwdStrength');
+      const togglePwd = $('#togglePwd');
+      const successModal = $('#successModal');
+      const modalDelete = successModal.querySelector('.delete');
+      const modalCloseBtn = $('#closeSuccess');
+
+     
+      const fullnameError = $('#fullnameError');
+      const emailError = $('#emailError');
+      const phoneError = $('#phoneError');
+      const passwordError = $('#passwordError');
+      const confirmError = $('#confirmError');
+      const termsError = $('#termsError');
+
+    
+      function isValidEmail(v) {
+   
+        return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+      }
+
+      function isValidPhone(v) {
+        if (!v) return true; 
+  
+        return /^(\+7|8)?[\s\-()0-9]{7,18}$/.test(v);
+      }
+
+      function passwordScore(pwd) {
+        // Score 0..4
+        let score = 0;
+        if (pwd.length >= 8) score++;
+        if (/[0-9]/.test(pwd)) score++;
+        if (/[A-Z]/.test(pwd) && /[a-z]/.test(pwd)) score++;
+        if (/[^A-Za-z0-9]/.test(pwd)) score++;
+        return score;
+      }
+
+      function updatePwdMeter() {
+        const v = password.value || '';
+        const s = passwordScore(v);
+        pwdStrength.value = s;
+   
+        pwdStrength.classList.remove('is-success','is-warning','is-danger');
+        if (s <= 1) pwdStrength.classList.add('is-danger');
+        else if (s === 2 || s === 3) pwdStrength.classList.add('is-warning');
+        else pwdStrength.classList.add('is-success');
+      }
+
+      function setError(el, msg) {
+        if (!el) return;
+        el.textContent = msg;
+        el.hidden = false;
+        const input = el.previousElementSibling?.querySelector('input') || el.previousElementSibling;
+        if (input) input.setAttribute('aria-invalid','true');
+      }
+
+      function clearError(el) {
+        if (!el) return;
+        el.textContent = '';
+        el.hidden = true;
+        const input = el.previousElementSibling?.querySelector('input') || el.previousElementSibling;
+        if (input) input.removeAttribute('aria-invalid');
+      }
+
+  
+      function validateForm() {
+        let ok = true;
+
+     
+        if (!fullname.value.trim()) {
+          setError(fullnameError, 'Пожалуйста, укажите ваше ФИО.');
+          ok = false;
+        } else {
+          clearError(fullnameError);
+        }
+
+   
+        if (!email.value.trim()) {
+          setError(emailError, 'Email обязателен.');
+          ok = false;
+        } else if (!isValidEmail(email.value.trim())) {
+          setError(emailError, 'Неверный формат email.');
+          ok = false;
+        } else {
+          clearError(emailError);
+        }
+
+   
+        if (!isValidPhone(phone.value.trim())) {
+          setError(phoneError, 'Неверный формат телефона.');
+          ok = false;
+        } else {
+          clearError(phoneError);
+        }
+
+   
+        if (!password.value) {
+          setError(passwordError, 'Пароль обязателен.');
+          ok = false;
+        } else if (password.value.length < 8) {
+          setError(passwordError, 'Пароль должен быть не менее 8 символов.');
+          ok = false;
+        } else {
+          clearError(passwordError);
+        }
+
+     
+        if (confirmPassword.value !== password.value) {
+          setError(confirmError, 'Пароли не совпадают.');
+          ok = false;
+        } else {
+          clearError(confirmError);
+        }
+
+   
+        if (!terms.checked) {
+          setError(termsError, 'Необходимо принять условия использования.');
+          ok = false;
+        } else {
+          clearError(termsError);
+        }
+
+
+        submitBtn.disabled = !ok;
+        return ok;
+      }
+
+      [fullname, email, phone, password, confirmPassword, terms].forEach(el => {
+        if (!el) return;
+        el.addEventListener('input', () => {
+          updatePwdMeter();
+          validateForm();
+        });
+        el.addEventListener('blur', validateForm);
+      });
+
+     
+      togglePwd.addEventListener('click', () => {
+        const isPwd = password.getAttribute('type') === 'password';
+        password.setAttribute('type', isPwd ? 'text' : 'password');
+        confirmPassword.setAttribute('type', isPwd ? 'text' : 'password');
+        togglePwd.textContent = isPwd ? 'Скрыть' : 'Показать';
+        togglePwd.setAttribute('aria-pressed', isPwd ? 'true' : 'false');
+      });
+
+ 
+      form.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+   
+        if (form.hp && form.hp.value) {
+  
+          return;
+        }
+        if (!validateForm()) {
+       
+          const firstError = document.querySelector('[aria-invalid="true"]');
+          if (firstError) firstError.focus();
+          return;
+        }
+
+       
+        const payload = {
+          fullname: fullname.value.trim(),
+          email: email.value.trim(),
+          phone: phone.value.trim(),
+          plan: document.getElementById('plan').value,
+          promo: document.getElementById('promo').value.trim()
+        };
+
+   
+        submitBtn.classList.add('is-loading');
+        submitBtn.disabled = true;
+
+     
+        setTimeout(() => {
+          submitBtn.classList.remove('is-loading');
+        
+          successModal.classList.add('is-active');
+          successModal.setAttribute('aria-hidden','false');
+        
+          form.reset();
+          updatePwdMeter();
+          submitBtn.disabled = true;
+        }, 800);
+      });
+
+    
+      function closeModal() {
+        successModal.classList.remove('is-active');
+        successModal.setAttribute('aria-hidden','true');
+      }
+      modalDelete.addEventListener('click', closeModal);
+      modalCloseBtn.addEventListener('click', closeModal);
+      successModal.querySelector('.modal-background').addEventListener('click', closeModal);
+ 
+      updatePwdMeter();
+      validateForm();
+
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && successModal.classList.contains('is-active')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+  <script src="./js/script.js"></script>
+</body>
+</html>

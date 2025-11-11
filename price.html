@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>INTEL — Pricing</title>
+  <link rel="stylesheet" href="./css/bulma.min.css" />
+</head>
+<body>
+    <nav class="navbar" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="index.html"><strong>INTEL</strong></a>
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBasicExample">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
+
+  <div id="navbarBasicExample" class="navbar-menu">
+
+    <div class="navbar-end">
+          <a class="navbar-item">
+        <a href="index.html" class="navbar-item">Home</a>
+      </a>
+
+      <a class="navbar-item">
+        <a href="news.html" class="navbar-item">News</a>
+      </a>
+
+      <div class="navbar-item has-dropdown is-hoverable">
+        <a class="navbar-link">
+          More
+        </a>
+
+        <div class="navbar-dropdown">
+          <a class="navbar-item"> 
+           <a href="about.html" class="navbar-item">About</a>
+          </a>
+          <a class="navbar-item">
+           <a href="contact.html" class="navbar-item">Contact</a>
+          </a>
+          <hr class="navbar-divider">
+        </div>
+      </div>
+      <div class="navbar-item">
+        <div class="buttons">
+          <a class="button is-primary" href="signup.html">
+            <strong>Sign up</strong>
+          </a>
+          <a class="button is-dark" href="./price.html">
+            Price
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+  <section class="hero is-link is-medium">
+    <div class="hero-body">
+      <div class="container">
+        <h1 class="title">Тарифы INTEL</h1>
+        <h2 class="subtitle">Подберите тариф под ваши задачи: домашний, бизнес или корпоративное решение</h2>
+
+        <div class="box" role="region" aria-label="billing toggle">
+          <div class="level is-mobile">
+            <div class="level-left">
+              <div class="level-item">
+                <strong>Оплата:</strong>
+              </div>
+            </div>
+            <div class="level-right">
+              <div class="level-item">
+                <div class="field is-grouped is-align-items-center">
+                  <div class="control">
+                    <span class="mr-2">Monthly</span>
+                  </div>
+                  <div class="control">
+                    <label class="checkbox" style="display:flex;align-items:center;">
+                      <input type="checkbox" id="billingToggle" aria-label="Переключить годовую оплату" />
+                      <span style="margin-left:.6rem">Yearly (-20%)</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="is-size-7 has-text-grey">При годовой оплате вы экономите 20% по сравнению с помесячной.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section">
+    <div class="container">
+      <div class="columns is-variable is-8">
+
+
+        <div class="column">
+          <div class="card">
+            <div class="card-content">
+              <p class="title is-4">Starter</p>
+              <p class="subtitle is-6">Для домашнего использования</p>
+
+              <div class="content">
+                <p class="is-size-3 has-text-weight-bold">
+                  <span class="price" data-monthly="10" data-yearly="96">10</span>
+                  <small class="has-text-grey"> $/mo</small>
+                </p>
+                <p class="mb-3">До 100 Мбит/с • Безлимитный трафик • Стандартная поддержка</p>
+
+                <ul>
+                  <li>Интернет для дома</li>
+                  <li>Роутер в аренду</li>
+                  <li>24/7 чат-поддержка</li>
+                </ul>
+
+                <div class="mt-4">
+                  <button class="button is-fullwidth is-primary select-plan" data-plan="Starter" data-price-monthly="10" data-price-yearly="96" aria-label="Выбрать Starter">Выбрать</button>
+                </div>
+
+                <p class="mt-2 is-size-7 has-text-grey">Годовая цена указана с учётом скидки.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="column">
+          <div class="card" style="border:2px solid #00d1b2;">
+            <div class="card-content">
+              <p class="title is-4">Pro <span class="tag is-success ml-2">Популярно</span></p>
+              <p class="subtitle is-6">Для активных пользователей и малого бизнеса</p>
+
+              <div class="content">
+                <p class="is-size-3 has-text-weight-bold">
+                  <span class="price" data-monthly="25" data-yearly="240">25</span>
+                  <small class="has-text-grey"> $/mo</small>
+                </p>
+                <p class="mb-3">До 500 Мбит/с • Приоритетная поддержка • Статический IP (опция)</p>
+
+                <ul>
+                  <li>Гарантированная пропускная способность</li>
+                  <li>QoS и SLA</li>
+                  <li>Персональный менеджер</li>
+                </ul>
+
+                <div class="mt-4">
+                  <button class="button is-fullwidth is-primary select-plan" data-plan="Pro" data-price-monthly="25" data-price-yearly="240" aria-label="Выбрать Pro">Подключиться</button>
+                </div>
+
+                <p class="mt-2 is-size-7 has-text-grey">Экономия при годовой оплате отображается вверху.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+ 
+        <div class="column">
+          <div class="card">
+            <div class="card-content">
+              <p class="title is-4">Enterprise</p>
+              <p class="subtitle is-6">Корпоративные решения и интеграции</p>
+
+              <div class="content">
+                <p class="is-size-3 has-text-weight-bold">
+                  <span class="price" data-monthly="100" data-yearly="960">100</span>
+                  <small class="has-text-grey"> $/mo</small>
+                </p>
+                <p class="mb-3">Неограниченная скорость • SLA 99.99% • Выделенные линии</p>
+
+                <ul>
+                  <li>Персональное решение</li>
+                  <li>Интеграция с существующей инфраструктурой</li>
+                  <li>Встроенная безопасность</li>
+                </ul>
+
+                <div class="mt-4">
+                  <button class="button is-fullwidth is-primary select-plan" data-plan="Enterprise" data-price-monthly="100" data-price-yearly="960" aria-label="Связаться по Enterprise">Связаться с нами</button>
+                </div>
+
+                <p class="mt-2 is-size-7 has-text-grey">Гибкие условия оплаты для крупных клиентов.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class="notification is-light" id="savingsInfo" role="status" aria-live="polite" style="display:none;">
+        <strong>Экономия:</strong> При годовой оплате вы экономите <span id="savingsValue">$0</span> в год (20%).
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section has-background-light">
+    <div class="container">
+      <h2 class="title has-text-centered">Сравнение планов</h2>
+
+      <div class="table-container">
+        <table class="table is-fullwidth is-striped is-hoverable" role="table" aria-describedby="compareHelp">
+          <thead>
+            <tr>
+              <th>Функция</th>
+              <th class="has-text-centered">Starter</th>
+              <th class="has-text-centered">Pro</th>
+              <th class="has-text-centered">Enterprise</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Скорость</td>
+              <td class="has-text-centered">до 100 Мбит/с</td>
+              <td class="has-text-centered">до 500 Мбит/с</td>
+              <td class="has-text-centered">неограниченно</td>
+            </tr>
+            <tr>
+              <td>Поддержка 24/7</td>
+              <td class="has-text-centered">✓</td>
+              <td class="has-text-centered">✓ (приоритет)</td>
+              <td class="has-text-centered">✓ (выделенная линия)</td>
+            </tr>
+            <tr>
+              <td>SLA</td>
+              <td class="has-text-centered">нет</td>
+              <td class="has-text-centered">99.9%</td>
+              <td class="has-text-centered">99.99%</td>
+            </tr>
+            <tr>
+              <td>Статический IP</td>
+              <td class="has-text-centered">—</td>
+              <td class="has-text-centered">Опция</td>
+              <td class="has-text-centered">Включено</td>
+            </tr>
+            <tr>
+              <td>Персональный менеджер</td>
+              <td class="has-text-centered">—</td>
+              <td class="has-text-centered">✓</td>
+              <td class="has-text-centered">✓</td>
+            </tr>
+            <tr>
+              <td>Гарантия настройки</td>
+              <td class="has-text-centered">Базовая</td>
+              <td class="has-text-centered">Ускоренная</td>
+              <td class="has-text-centered">Премиум + SLA</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p id="compareHelp" class="is-size-7 has-text-grey">Точные условия зависят от региона и технической возможности подключения.</p>
+    </div>
+  </section>
+
+
+  <section class="section">
+    <div class="container">
+      <h2 class="title has-text-centered">Калькулятор стоимости</h2>
+      <div class="columns is-vcentered">
+        <div class="column is-half">
+          <div class="box">
+            <form id="calcForm" aria-label="Калькулятор тарифов">
+              <div class="field">
+                <label class="label">Выберите тариф</label>
+                <div class="control">
+                  <div class="select is-fullwidth">
+                    <select id="calcPlan" aria-label="Выбор плана для расчета">
+                      <option value="Starter">Starter</option>
+                      <option value="Pro" selected>Pro</option>
+                      <option value="Enterprise">Enterprise</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="label">Дополнительные опции</label>
+                <div class="control">
+                  <label class="checkbox"><input type="checkbox" id="optStaticIp" /> Статический IP (+$5/мес)</label>
+                </div>
+                <div class="control mt-2">
+                  <label class="checkbox"><input type="checkbox" id="optSla" /> Расширенное SLA (+$20/мес)</label>
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="label">Срок оплаты</label>
+                <div class="control">
+                  <div class="select is-fullwidth">
+                    <select id="calcPeriod" aria-label="Период оплаты">
+                      <option value="monthly">Monthly</option>
+                      <option value="yearly">Yearly (-20%)</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="field">
+                <button class="button is-primary" id="calcBtn" type="button">Рассчитать</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="column is-half">
+          <div class="box">
+            <h3 class="title is-5">Итог</h3>
+            <p class="is-size-4" id="calcResult" aria-live="polite">Выберите параметры и нажмите «Рассчитать»</p>
+            <p class="has-text-grey is-size-7">Подробная смета будет отправлена на email при оформлении.</p>
+            <div class="mt-3">
+              <button class="button is-link" id="calcSubscribe" disabled>Оформить</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section has-background-light">
+    <div class="container">
+      <h2 class="title has-text-centered">Вопросы и ответы</h2>
+
+      <div class="content">
+        <div class="box" id="faq">
+          <article class="message">
+            <div class="message-header" role="button" tabindex="0" aria-expanded="false" data-target="faq1">
+              <p>Как подключиться?</p>
+              <button class="button is-small is-white" aria-hidden="true">+</button>
+            </div>
+            <div id="faq1" class="message-body is-hidden">
+              Наш специалист свяжется с вами для проверки технической возможности подключения и согласования времени установки.
+            </div>
+          </article>
+
+          <article class="message">
+            <div class="message-header" role="button" tabindex="0" aria-expanded="false" data-target="faq2">
+              <p>Можно ли сменить тариф?</p>
+              <button class="button is-small is-white" aria-hidden="true">+</button>
+            </div>
+            <div id="faq2" class="message-body is-hidden">
+              Да — смена тарифа возможна в личном кабинете или по заявке в службу поддержки. При переходе возможны условия и скидки.
+            </div>
+          </article>
+
+          <article class="message">
+            <div class="message-header" role="button" tabindex="0" aria-expanded="false" data-target="faq3">
+              <p>Какие способы оплаты доступны?</p>
+              <button class="button is-small is-white" aria-hidden="true">+</button>
+            </div>
+            <div id="faq3" class="message-body is-hidden">
+              Мы принимаем банковские карты, онлайн-оплату, выставляем счета для юрлиц и интегрируемся с корпоративной бухгалтерией.
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section">
+    <div class="container">
+      <div class="columns">
+        <div class="column">
+          <h2 class="title is-5">Отзывы клиентов</h2>
+          <div class="box">
+            <p>«Перешли на план Pro — заметили повышение стабильности и оперативную поддержку»<br><strong>— ТОО «Tech Solutions»</strong></p>
+          </div>
+          <div class="box">
+            <p>«Быстрая установка и гибкие условия для офиса»<br><strong>— ИП «A. Karim»</strong></p>
+          </div>
+        </div>
+        <div class="column">
+          <h2 class="title is-5">Мы принимаем</h2>
+          <div class="columns is-mobile is-multiline is-vcentered">
+            <div class="column is-3"><img src="https://avatars.mds.yandex.net/i?id=5808caf047dec32aaf26caab246a9efd75a80fe0-4391775-images-thumbs&n=13" alt="Visa"></div>
+            <div class="column is-3"><img src="https://avatars.mds.yandex.net/i?id=f8d8fe6f8c0bb530ff45754868cdbbea68d068dd-3693917-images-thumbs&n=13" alt="Mastercard"></div>
+            <div class="column is-3"><img src="https://avatars.mds.yandex.net/i?id=460aa04acc0de727b4c4f4b7c7b6da6ececf5a54-2938367-images-thumbs&n=13" alt="Online Pay"></div>
+            <div class="column is-3"><img src="https://avatars.mds.yandex.net/i?id=b0cd12845ea74c52556f6ee1c6504c116f03a64e-17020949-images-thumbs&n=13" alt="Invoice"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section">
+    <div class="container has-text-centered">
+      <div class="box">
+        <h2 class="title">Готовы подключиться?</h2>
+        <p class="subtitle">Выберите тариф и оформите заявку — мы свяжемся с вами в течение рабочего дня.</p>
+        <button class="button is-primary is-large select-plan" data-plan="Pro" data-price-monthly="25" data-price-yearly="240">Подключиться сейчас</button>
+      </div>
+    </div>
+  </section>
+
+
+  <div id="orderModal" class="modal" aria-hidden="true">
+    <div class="modal-background"></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
+      <header class="modal-card-head">
+        <p id="orderTitle" class="modal-card-title">Оформление тарифного плана</p>
+        <button class="delete" aria-label="close"></button>
+      </header>
+      <section class="modal-card-body">
+        <form id="orderForm">
+          <div class="field">
+            <label class="label">Выбранный план</label>
+            <p id="orderPlan" class="has-text-weight-semibold"></p>
+          </div>
+          <div class="field">
+            <label class="label" for="orderName">ФИО</label>
+            <div class="control">
+              <input id="orderName" class="input" required />
+            </div>
+          </div>
+          <div class="field">
+            <label class="label" for="orderEmail">Email</label>
+            <div class="control">
+              <input id="orderEmail" class="input" type="email" required />
+            </div>
+          </div>
+          <div class="field">
+            <label class="label" for="orderPhone">Телефон</label>
+            <div class="control">
+              <input id="orderPhone" class="input" type="tel" />
+            </div>
+          </div>
+          <div class="field">
+            <label class="label" for="orderNotes">Комментарий (необязательно)</label>
+            <div class="control">
+              <textarea id="orderNotes" class="textarea"></textarea>
+            </div>
+          </div>
+        </form>
+        <div id="orderMsg" class="notification is-hidden"></div>
+      </section>
+      <footer class="modal-card-foot">
+        <button class="button is-success" id="orderSubmit">Отправить заявку</button>
+        <button class="button" id="orderCancel">Отмена</button>
+      </footer>
+    </div>
+  </div>
+
+
+  <footer class="footer">
+    <div class="content has-text-centered">
+      <p><strong>INTEL</strong> — стабильный интернет и решения для бизнеса. © 2025</p>
+      <p class="is-size-7 has-text-grey">Условия и доступность услуг зависят от региона. Информация предоставлена для ознакомления.</p>
+    </div>
+  </footer>
+
+
+  <style>
+    .is-hidden { display: none; }
+    .price { font-variant-numeric: tabular-nums; }
+    .message-header[role="button"] { cursor: pointer; display:flex; align-items:center; justify-content:space-between; }
+    .message-body.is-hidden { display:none; }
+    [role="button"]:focus { outline: 3px solid rgba(0, 209, 178, 0.25); outline-offset: 2px; }
+  </style>
+
+
+  <script>
+    (function () {
+      const $ = sel => document.querySelector(sel);
+      const $$ = sel => Array.from(document.querySelectorAll(sel));
+ 
+
+      const billingToggle = $('#billingToggle');
+      const priceEls = $$('.price');
+      const savingsInfo = $('#savingsInfo');
+      const savingsValue = $('#savingsValue');
+
+      function updatePrices() {
+        const yearly = billingToggle.checked;
+        priceEls.forEach(span => {
+          const monthly = Number(span.dataset.monthly);
+          const yearlyVal = Number(span.dataset.yearly);
+          if (yearly) {
+            span.textContent = yearlyVal;
+
+          } else {
+            span.textContent = monthly;
+          }
+        });
+
+
+        const proMonthly = Number(document.querySelector('.select-plan[data-plan="Pro"]').dataset.priceMonthly) || 25;
+        const proYearly = Number(document.querySelector('.select-plan[data-plan="Pro"]').dataset.priceYearly) || 240;
+        if (yearly) {
+          const monthlyCost = proMonthly * 12;
+          const saving = monthlyCost - proYearly;
+          savingsValue.textContent = '$' + saving;
+          savingsInfo.style.display = 'block';
+        } else {
+          savingsInfo.style.display = 'none';
+        }
+      }
+
+      billingToggle.addEventListener('change', updatePrices);
+      updatePrices(); 
+
+
+      const selectBtns = $$('.select-plan');
+      const orderModal = $('#orderModal');
+      const orderPlan = $('#orderPlan');
+      const orderForm = $('#orderForm');
+      const orderSubmit = $('#orderSubmit');
+      const orderCancel = $('#orderCancel');
+      const orderMsg = $('#orderMsg');
+
+      selectBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const plan = btn.dataset.plan;
+          const yearly = billingToggle.checked;
+          const price = yearly ? btn.dataset.priceYearly : btn.dataset.priceMonthly;
+          orderPlan.textContent = plan + ' — ' + price + (yearly ? ' $/yr' : ' $/mo');
+          openModal(orderModal);
+        });
+      });
+
+      function openModal(modal) {
+        modal.classList.add('is-active');
+        modal.setAttribute('aria-hidden','false');
+
+        setTimeout(()=> {
+          const first = modal.querySelector('input, textarea, select, button');
+          if (first) first.focus();
+        }, 100);
+      }
+
+      function closeModal(modal) {
+        modal.classList.remove('is-active');
+        modal.setAttribute('aria-hidden','true');
+      }
+
+
+      orderModal.querySelectorAll('.delete, .modal-background').forEach(el => el.addEventListener('click', () => closeModal(orderModal)));
+      orderCancel.addEventListener('click', () => closeModal(orderModal));
+
+    
+      orderSubmit.addEventListener('click', () => {
+        const name = $('#orderName').value.trim();
+        const email = $('#orderEmail').value.trim();
+        if (!name) {
+          orderMsg.classList.remove('is-hidden','is-success');
+          orderMsg.classList.add('notification','is-danger');
+          orderMsg.textContent = 'Укажите, пожалуйста, ваше ФИО.';
+          return;
+        }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+          orderMsg.classList.remove('is-hidden','is-success');
+          orderMsg.classList.add('notification','is-danger');
+          orderMsg.textContent = 'Введите корректный email.';
+          return;
+        }
+
+        orderSubmit.classList.add('is-loading');
+
+        setTimeout(() => {
+          orderSubmit.classList.remove('is-loading');
+          orderMsg.classList.remove('is-hidden','is-danger');
+          orderMsg.classList.add('notification','is-success');
+          orderMsg.textContent = 'Заявка принята. Наш менеджер свяжется с вами в ближайшее время.';
+
+          setTimeout(() => {
+            closeModal(orderModal);
+            orderForm.reset();
+            orderMsg.className = 'notification is-hidden';
+          }, 1400);
+        }, 900);
+      });
+
+ 
+      const calcBtn = $('#calcBtn');
+      const calcPlan = $('#calcPlan');
+      const calcPeriod = $('#calcPeriod');
+      const optStaticIp = $('#optStaticIp');
+      const optSla = $('#optSla');
+      const calcResult = $('#calcResult');
+      const calcSubscribe = $('#calcSubscribe');
+
+      const basePrices = {
+        Starter: { monthly: 10, yearly: 96 },
+        Pro: { monthly: 25, yearly: 240 },
+        Enterprise: { monthly: 100, yearly: 960 }
+      };
+
+      calcBtn.addEventListener('click', () => {
+        const plan = calcPlan.value;
+        const period = calcPeriod.value;
+        let base = period === 'monthly' ? basePrices[plan].monthly : basePrices[plan].yearly;
+
+        if (optStaticIp.checked) base += period === 'monthly' ? 5 : 5 * 12 * 0.8;
+        if (optSla.checked) base += period === 'monthly' ? 20 : 20 * 12 * 0.8;
+
+        if (period === 'monthly') {
+          calcResult.textContent = `Итог: $${base.toFixed(2)} / месяц`;
+        } else {
+          calcResult.textContent = `Итог: $${base.toFixed(2)} / год (со скидкой)`;
+        }
+        calcSubscribe.disabled = false;
+        calcSubscribe.dataset.plan = plan;
+        calcSubscribe.dataset.price = base.toFixed(2);
+      });
+
+
+      calcSubscribe.addEventListener('click', () => {
+        const plan = calcSubscribe.dataset.plan || calcPlan.value;
+        const price = calcSubscribe.dataset.price || '';
+        orderPlan.textContent = plan + (price ? (' — $' + price) : '');
+        openModal(orderModal);
+      });
+
+
+      const faqHeaders = Array.from(document.querySelectorAll('#faq .message-header'));
+      faqHeaders.forEach(h => {
+        const targetId = h.dataset.target;
+        const body = document.getElementById(targetId);
+        h.addEventListener('click', () => {
+          const expanded = h.getAttribute('aria-expanded') === 'true';
+          h.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+          if (body) body.classList.toggle('is-hidden');
+        });
+
+        h.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            h.click();
+          }
+        });
+      });
+
+  
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (orderModal.classList.contains('is-active')) closeModal(orderModal);
+        }
+      });
+
+      updatePrices();
+    })();
+  </script>
+   
+   <script src="./js/script.js"></script>
+</body>
+</html>
